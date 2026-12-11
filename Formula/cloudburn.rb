@@ -1,8 +1,8 @@
 class Cloudburn < Formula
   desc "CLI for cloud cost optimization"
   homepage "https://cloudburn.io/docs"
-  url "https://registry.npmjs.org/cloudburn/-/cloudburn-0.18.17.tgz"
-  sha256 "8377568838b09ac13dd462cab07a3079a9cd4b0b33b442efc8947d32488ec257"
+  url "https://registry.npmjs.org/cloudburn/-/cloudburn-0.18.18.tgz"
+  sha256 "7991f4fb99f4639df0dd34787637e9165298779c4a87584c931eebd6f85b69e1"
   license "Apache-2.0"
 
   depends_on "node"
